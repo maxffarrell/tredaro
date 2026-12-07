@@ -13,17 +13,23 @@
 		{
 			"matchUpdateTypes": ["minor", "patch", "pin", "digest"],
 			"automerge": true,
-			"automergeType": "branch"
+			"automergeType": "pr"
 		},
 		{
 			"matchDepTypes": ["devDependencies"],
 			"automerge": true,
-			"automergeType": "branch"
+			"automergeType": "pr"
 		},
 		{
 			"matchUpdateTypes": ["minor", "patch"],
 			"groupName": "weekly-minor-patch-updates"
+		},
+		{
+			"description": "Keep TypeScript 6 until SvelteKit and typescript-eslint support TypeScript 7",
+			"matchManagers": ["npm"],
+			"matchPackageNames": ["typescript"],
+			"allowedVersions": "<7.0.0"
 		}
 	],
-	"platformAutomerge": true
+	"platformAutomerge": false
 }
