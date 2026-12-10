@@ -7,9 +7,9 @@ allowBuilds:
 
 overrides:
   # node-pre-gyp pulls tar 7, which has archive-handling vulnerabilities fixed in tar 8.
-  '@mapbox/node-pre-gyp>tar': 8.1.4
+  '@mapbox/node-pre-gyp>tar': 8.1.5
   # Keep Better Auth core and plugins on one utility version for compatible types.
-  '@better-auth/utils': 0.5.2
+  '@better-auth/utils': 0.5.3
   # drizzle-kit's deprecated @esbuild-kit loader pins esbuild <0.25 (GHSA-67mh-4wv8-2f99).
   '@esbuild-kit/core-utils>esbuild': ^0.28.0
   # typescript-estree pins minimatch 10.x (GHSA-g3hv-75wg-m249); patched in >=11.0.1.
