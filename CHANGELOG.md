@@ -1,5 +1,35 @@
 # tredaro
 
+## 0.3.6
+
+### Patch Changes
+
+- Refresh application dependencies in the released image.
+
+## 0.3.5
+
+### Patch Changes
+
+- d53acaa: Update dependencies to latest versions and patch security vulnerabilities.
+
+## 0.3.4
+
+### Patch Changes
+
+- e9fb02a: Restore "Try the live demo" copy on the demo sign-in card so the installed deploy helper's login verification matches again.
+
+## 0.3.3
+
+### Patch Changes
+
+- 0ea8a5a: Fix deploy verify: check the login page for the current "Explore a seeded demo" copy instead of the removed "Try the live demo" text.
+
+## 0.3.2
+
+### Patch Changes
+
+- 6a0d0ba: Restore the full-width sticky demo banner so it stays visible while scrolling.
+
 ## 0.3.1
 
 ### Patch Changes

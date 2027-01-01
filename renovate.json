@@ -1,7 +1,9 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["config:best-practices"],
-	"dependencyDashboard": true,
+	"dependencyDashboard": {
+		"enabled": true
+	},
 	"prConcurrentLimit": 2,
 	"separateMinorPatch": false,
 	"separateMultipleMajor": true,
@@ -11,17 +13,23 @@
 		{
 			"matchUpdateTypes": ["minor", "patch", "pin", "digest"],
 			"automerge": true,
-			"automergeType": "branch"
+			"automergeType": "pr"
 		},
 		{
 			"matchDepTypes": ["devDependencies"],
 			"automerge": true,
-			"automergeType": "branch"
+			"automergeType": "pr"
 		},
 		{
 			"matchUpdateTypes": ["minor", "patch"],
 			"groupName": "weekly-minor-patch-updates"
+		},
+		{
+			"description": "Keep TypeScript 6 until SvelteKit and typescript-eslint support TypeScript 7",
+			"matchManagers": ["npm"],
+			"matchPackageNames": ["typescript"],
+			"allowedVersions": "<7.0.0"
 		}
 	],
-	"platformAutomerge": true
+	"platformAutomerge": false
 }

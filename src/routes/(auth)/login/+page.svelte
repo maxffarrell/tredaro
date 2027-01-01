@@ -54,15 +54,15 @@
 {#if page.data.demo}
 	<form method="POST" action="/demo" class="mb-8 space-y-3 rounded-xl border bg-muted/40 p-4">
 		<div class="space-y-1">
-			<h2 class="font-semibold">Try it first — no sign-up needed</h2>
+			<h2 class="font-semibold">Try the live demo — no sign-up needed</h2>
 			<p class="text-sm text-muted-foreground">
 				Explore a seeded demo — staff or customer view. Sessions last 8 minutes.
 			</p>
 		</div>
 		<Button type="submit" class="w-full"><Sparkles /> Staff view</Button>
-		<Button type="submit" formaction="/demo?view=member" variant="outline" class="w-full"
-			><Sparkles /> Customer view</Button
-		>
+		<Button type="submit" formaction="/demo?view=member" variant="outline" class="w-full">
+			<Sparkles /> Customer view
+		</Button>
 	</form>
 {/if}
 
@@ -105,14 +105,14 @@
 		</div>
 		<div class="grid gap-2">
 			{#if page.data.suite}
-				<Button type="button" variant="outline" onclick={suite}
-					><KeyRound /> Continue with Leroa</Button
-				>
+				<Button type="button" variant="outline" onclick={suite}>
+					<KeyRound /> Continue with Leroa
+				</Button>
 			{/if}
 			{#if page.data.security}
-				<Button type="button" variant="outline" onclick={passkey}
-					><KeyRound /> Sign in with a passkey</Button
-				>
+				<Button type="button" variant="outline" onclick={passkey}>
+					<KeyRound /> Sign in with a passkey
+				</Button>
 				<Button type="button" variant="outline" onclick={() => (showSso = !showSso)}>
 					<Building />
 					{showSso ? 'Use a password instead' : 'Single sign-on (SAML / OIDC)'}
@@ -123,7 +123,9 @@
 	{#if !page.data.demo}<p class="text-center text-sm text-muted-foreground">
 			New to Tredaro? <a
 				href="/signup{page.url.search}"
-				class="font-medium text-foreground underline-offset-4 hover:underline">Create an account</a
+				class="font-medium text-foreground underline-offset-4 hover:underline"
 			>
+				Create an account
+			</a>
 		</p>{/if}
 </form>

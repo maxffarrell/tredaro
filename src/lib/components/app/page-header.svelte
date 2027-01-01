@@ -15,7 +15,7 @@
 <svelte:head><title>{title} · Tredaro</title></svelte:head>
 
 <header
-	class="sticky top-0 z-10 flex h-14 shrink-0 items-center gap-2 border-b bg-background/80 px-4 backdrop-blur"
+	class="sticky top-[var(--demo-banner-h,0px)] z-10 flex h-14 shrink-0 items-center gap-2 border-b bg-background/80 px-4 backdrop-blur"
 >
 	<Sidebar.Trigger class="-ml-1" />
 	<Separator orientation="vertical" class="mr-1 data-[orientation=vertical]:h-4" />
@@ -27,9 +27,9 @@
 				</Breadcrumb.Item>
 				<Breadcrumb.Separator class="hidden md:block" />
 			{/each}
-			<Breadcrumb.Item class="min-w-0"
-				><Breadcrumb.Page class="truncate font-medium">{title}</Breadcrumb.Page></Breadcrumb.Item
-			>
+			<Breadcrumb.Item class="min-w-0">
+				<Breadcrumb.Page class="truncate font-medium">{title}</Breadcrumb.Page>
+			</Breadcrumb.Item>
 		</Breadcrumb.List>
 	</Breadcrumb.Root>
 	{#if actions}<div class="ml-auto flex min-w-0 items-center gap-2 overflow-x-auto">
